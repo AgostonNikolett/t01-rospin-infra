@@ -1,0 +1,21 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    Guardians of the Galaxy
+Team code:    t01
+Members:
+  - Agoston Nikolett, Agoston Nikolett
+  - Airinei Ionut, farUNESPECTED
+
+Apps repository:   https://github.com/AgostonNikolett/t01-rospin-apps
+Infra repository:  https://github.com/AgostonNikolett/t01-rospin-infra
+
+Live frontend:     https://rospin-ui-t01-dev-c162.braveplant-ab32e1b2.austriaeast.azurecontainerapps.io
+Live backend:      https://rospin-api-t01-dev-c162.braveplant-ab32e1b2.austriaeast.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/AgostonNikolett/t01-rospin-infra/actions/runs/47333973947
+  backend:    https://github.com/AgostonNikolett/t01-rospin-apps/actions/runs/47343092675
+  frontend:   https://github.com/AgostonNikolett/t01-rospin-apps/actions/runs/47333490979
+
+What did your AI agent change? (one sentence)
+  We added a new region (Cluj-Napoca).
